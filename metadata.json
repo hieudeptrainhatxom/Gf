@@ -1,0 +1,6 @@
+{
+  "name": "GF Mall — Green Farm Mall",
+  "description": "Sàn thương mại điện tử nông sản kết nối nông dân, hợp tác xã và nhà cung cấp với người mua. Nguồn gốc minh bạch, giao nhận tối ưu cho hàng tươi sống.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
